@@ -4,14 +4,14 @@
   "description": "A media recommender based on word coverage and planning list.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "docker": "docker-compose -f compose.yaml up"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/IchanP/miruyo.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Pontus Grandin",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/IchanP/miruyo/issues"
