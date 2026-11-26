@@ -10,7 +10,7 @@ const poolConfig: PoolConfig = {
 };
 
 const pool = new Pool(poolConfig);
-pool.on("error", (err) => {
+pool.on("error", (err: Error) => {
   // TODO swap this to pino/http logging thing
   console.error("Unexpected err on idle client", err);
 });

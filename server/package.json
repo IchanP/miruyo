@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "npx tsx --watch --env-file=.env ./app/app.ts"
+    "dev": "npx tsx --watch --env-file=.env ./app/server.ts"
   },
   "keywords": [],
   "author": "",

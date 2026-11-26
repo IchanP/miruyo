@@ -1,5 +1,4 @@
-import express, { type Express, type Request, type Response } from "express";
-import { Config } from "../config/environment.ts";
+import express, { type Express} from "express";
 
 const app: Express = express();
 
