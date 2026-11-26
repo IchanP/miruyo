@@ -1,5 +1,5 @@
 query($userName: String){
-  MediaListCollection(userName: $userName, type: ANIME, status: PLANNING){
+  MediaListCollection(userName: $userName, type: ANIME){
     lists{
       entries{
         media{

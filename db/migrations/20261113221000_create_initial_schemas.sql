@@ -17,6 +17,7 @@ CREATE TYPE media_format as ENUM ('TV', 'TV_SHORT', 'MOVIE', 'SPECIAL', 'OVA', '
 CREATE TYPE media_type as ENUM ('MANGA', 'ANIME');
 
 -- TODO think about how to match in genre and stuff later (tags?)
+/* TODO ADD EPISODES/CHAPTERS, DESCRIPTION AND SOURCE (FOR ANIME) */
 CREATE TABLE anilist_media (
     id bigint PRIMARY KEY,
     en_title text,
