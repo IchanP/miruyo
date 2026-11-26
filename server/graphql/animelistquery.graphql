@@ -1,0 +1,41 @@
+query($userName: String){
+  MediaListCollection(userName: $userName, type: ANIME, status: PLANNING){
+    lists{
+      entries{
+        media{
+          id,
+          title {
+            romaji,
+            english,
+            native
+          },
+          episodes,
+          source,
+          description
+          genres,
+          synonyms,
+          studios(isMain: true){
+            nodes{
+              name,
+              isAnimationStudio
+            }
+          },
+          coverImage{
+            large
+          },
+          bannerImage,
+          weightedScore,
+          meanScore,
+          tags{
+            name,
+            description,
+            rank,
+            isMediaSpoiler,
+            isAdult
+          },
+          isAdult,
+        }
+      }
+    }
+  }
+}
